@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.js.map
+*.d.ts
+!src/**/*.d.ts
+screenshots/
+recordings/
+.env
+android-mcp.config.json
+.android-mcp.json
+*.tgz
+coverage/
+.DS_Store
+Thumbs.db

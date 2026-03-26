@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "android-mcp": {
+      "command": "node",
+      "args": ["dist/mcp/server.js"],
+      "env": {
+        "ADB_PATH": "adb",
+        "MAX_ACTIONS_PER_MINUTE": "120",
+        "COMMAND_TIMEOUT_MS": "30000",
+        "MAX_RETRIES": "3",
+        "ALLOW_DESTRUCTIVE_OPS": "false",
+        "DEBUG": "false"
+      }
+    }
+  }
+}
